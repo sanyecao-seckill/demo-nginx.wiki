@@ -67,9 +67,9 @@ http {
         log_format  access  '$remote_addr - $remote_user [$time_local] "$request" $status '
             '"$upstream_addr" "$upstream_status" "$upstream_response_time" userId:"$user_id"';
 
-        #加载lua文件
+        #加载lua文件（换成文件的实际绝对路径）
         lua_package_path "/Users/~/Documents/seckillproject/demo-nginx/lua/?.lua;;";
-        #导入其他文件
+        #导入其他文件（换成文件的实际绝对路径）
         include /Users/~/Documents/seckillproject/demo-nginx/domain/domain.com;
         include /Users/~/Documents/seckillproject/demo-nginx/domain/internal.com;
         include /Users/~/Documents/seckillproject/demo-nginx/config/upstream.conf;
