@@ -60,7 +60,7 @@ http {
         #执行压缩的HTTP请求的最低协议版本，可以不设置，默认就是1.1
         #gzip_http_version 1.1; 
         #哪些响应类型，会执行压缩，如果静态资源放到CDN了，那这里只要配置文本和html即可
-        #gzip_types      text/plain text/html;
+        gzip_types      text/plain;
 
          
         #acccess_log的日志格式
